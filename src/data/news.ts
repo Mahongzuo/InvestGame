@@ -1,0 +1,22 @@
+export const NEWS_EVENTS: { date: string; message: string }[] = [
+    { date: '2020-01-23', message: '突发：武汉因疫情封城。' },
+    { date: '2020-03-09', message: '市场恐慌：标普500触发熔断。' },
+    { date: '2020-03-12', message: '黑色星期四：全球股市暴跌。' },
+    { date: '2020-03-23', message: '美联储行动：宣布无限量化宽松 (QE)。' },
+    { date: '2020-05-25', message: '比特币减半：发生在经济不确定性之中。' },
+    { date: '2020-11-09', message: '辉瑞宣布新冠疫苗有效率达90%。' },
+    { date: '2021-01-28', message: '游戏驿站 (GME) 逼空：散户对决华尔街。' },
+    { date: '2021-02-08', message: '特斯拉购入15亿美元比特币。' },
+    { date: '2021-11-10', message: '比特币创下6.9万美元的历史新高。' },
+    { date: '2022-02-24', message: '地缘政治紧张：东欧冲突爆发。' },
+    { date: '2022-05-09', message: 'LUNA崩盘：Terra生态系统归零。' },
+    { date: '2022-11-30', message: 'OpenAI 发布 ChatGPT。' },
+    { date: '2023-01-23', message: '微软向 OpenAI 投资100亿美元。' },
+    { date: '2023-03-10', message: '硅谷银行破产倒闭。' },
+    { date: '2023-05-25', message: '英伟达预测AI需求爆发，股价飙升。' },
+    { date: '2024-01-10', message: 'SEC 批准比特币现货 ETF。' },
+    { date: '2024-03-01', message: 'Manus AI 发布，重新定义编程。' },
+    { date: '2024-11-05', message: '美国大选结果影响市场。' },
+    { date: '2025-06-01', message: '传闻某大厂内部实现AGI。' },
+    { date: '2026-01-01', message: '财富浪潮预测：AI接管40%的交易。' }
+];

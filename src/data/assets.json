@@ -1,0 +1,567 @@
+[
+    {
+        "id": "NVDA",
+        "name": "英伟达",
+        "category": "AI_Core",
+        "appearDate": "2020-01-01",
+        "volatility": 0.4,
+        "priceHistory": {
+            "2020": 6,
+            "2021": 13,
+            "2022": 27,
+            "2023": 17,
+            "2024": 50,
+            "2025": 140,
+            "2026": 200
+        }
+    },
+    {
+        "id": "AMD",
+        "name": "超威半导体",
+        "category": "AI_Core",
+        "appearDate": "2020-01-01",
+        "volatility": 0.45,
+        "priceHistory": {
+            "2020": 49,
+            "2021": 91,
+            "2022": 143,
+            "2023": 65,
+            "2024": 147,
+            "2025": 180,
+            "2026": 220
+        }
+    },
+    {
+        "id": "MSFT",
+        "name": "微软",
+        "category": "AI_Core",
+        "appearDate": "2020-01-01",
+        "volatility": 0.2,
+        "priceHistory": {
+            "2020": 160,
+            "2021": 220,
+            "2022": 330,
+            "2023": 240,
+            "2024": 370,
+            "2025": 450,
+            "2026": 500
+        }
+    },
+    {
+        "id": "GOOGL",
+        "name": "谷歌",
+        "category": "AI_Core",
+        "appearDate": "2020-01-01",
+        "volatility": 0.25,
+        "priceHistory": {
+            "2020": 67,
+            "2021": 89,
+            "2022": 145,
+            "2023": 90,
+            "2024": 140,
+            "2025": 180,
+            "2026": 210
+        }
+    },
+    {
+        "id": "AMZN",
+        "name": "亚马逊",
+        "category": "AI_Core",
+        "appearDate": "2020-01-01",
+        "volatility": 0.3,
+        "priceHistory": {
+            "2020": 94,
+            "2021": 160,
+            "2022": 165,
+            "2023": 85,
+            "2024": 150,
+            "2025": 200,
+            "2026": 240
+        }
+    },
+    {
+        "id": "TSM",
+        "name": "台积电",
+        "category": "AI_Core",
+        "appearDate": "2020-01-01",
+        "volatility": 0.3,
+        "priceHistory": {
+            "2020": 58,
+            "2021": 120,
+            "2022": 130,
+            "2023": 80,
+            "2024": 140,
+            "2025": 180,
+            "2026": 230
+        }
+    },
+    {
+        "id": "AVGO",
+        "name": "博通",
+        "category": "AI_Core",
+        "appearDate": "2020-01-01",
+        "volatility": 0.35,
+        "priceHistory": {
+            "2020": 300,
+            "2021": 440,
+            "2022": 660,
+            "2023": 550,
+            "2024": 1100,
+            "2025": 1600,
+            "2026": 2000
+        }
+    },
+    {
+        "id": "PLTR",
+        "name": "Palantir",
+        "category": "AI_Core",
+        "appearDate": "2020-09-30",
+        "volatility": 0.6,
+        "priceHistory": {
+            "2020": 9.5,
+            "2021": 25,
+            "2022": 18,
+            "2023": 6,
+            "2024": 17,
+            "2025": 40,
+            "2026": 60
+        }
+    },
+    {
+        "id": "OPENAI",
+        "name": "OpenAI (模拟)",
+        "category": "AI_Core",
+        "appearDate": "2022-11-30",
+        "volatility": 0.8,
+        "priceHistory": {
+            "2022": 5,
+            "2023": 25,
+            "2024": 80,
+            "2025": 160,
+            "2026": 300
+        }
+    },
+    {
+        "id": "ANTH",
+        "name": "Anthropic",
+        "category": "AI_Core",
+        "appearDate": "2023-03-01",
+        "volatility": 0.7,
+        "priceHistory": {
+            "2023": 5,
+            "2024": 30,
+            "2025": 80,
+            "2026": 150
+        }
+    },
+    {
+        "id": "SMCI",
+        "name": "超微电脑",
+        "category": "AI_Core",
+        "appearDate": "2020-01-01",
+        "volatility": 0.8,
+        "priceHistory": {
+            "2020": 30,
+            "2021": 35,
+            "2022": 45,
+            "2023": 80,
+            "2024": 300,
+            "2025": 1000,
+            "2026": 1200
+        }
+    },
+    {
+        "id": "BYTE",
+        "name": "字节跳动",
+        "category": "China_Project",
+        "appearDate": "2020-01-01",
+        "volatility": 0.5,
+        "priceHistory": {
+            "2020": 100,
+            "2021": 400,
+            "2022": 200,
+            "2023": 220,
+            "2024": 300,
+            "2025": 350,
+            "2026": 450
+        }
+    },
+    {
+        "id": "TCEHY",
+        "name": "腾讯控股",
+        "category": "China_Project",
+        "appearDate": "2020-01-01",
+        "volatility": 0.4,
+        "priceHistory": {
+            "2020": 48,
+            "2021": 90,
+            "2022": 45,
+            "2023": 40,
+            "2024": 38,
+            "2025": 55,
+            "2026": 70
+        }
+    },
+    {
+        "id": "BABA",
+        "name": "阿里巴巴",
+        "category": "China_Project",
+        "appearDate": "2020-01-01",
+        "volatility": 0.4,
+        "priceHistory": {
+            "2020": 210,
+            "2021": 230,
+            "2022": 120,
+            "2023": 88,
+            "2024": 75,
+            "2025": 90,
+            "2026": 110
+        }
+    },
+    {
+        "id": "PDD",
+        "name": "拼多多",
+        "category": "China_Project",
+        "appearDate": "2020-01-01",
+        "volatility": 0.6,
+        "priceHistory": {
+            "2020": 40,
+            "2021": 180,
+            "2022": 60,
+            "2023": 90,
+            "2024": 150,
+            "2025": 120,
+            "2026": 140
+        }
+    },
+    {
+        "id": "BIDU",
+        "name": "百度",
+        "category": "China_Project",
+        "appearDate": "2020-01-01",
+        "volatility": 0.4,
+        "priceHistory": {
+            "2020": 130,
+            "2021": 250,
+            "2022": 140,
+            "2023": 130,
+            "2024": 100,
+            "2025": 110,
+            "2026": 120
+        }
+    },
+    {
+        "id": "HUAWEI",
+        "name": "华为 (模拟)",
+        "category": "China_Project",
+        "appearDate": "2020-01-01",
+        "volatility": 0.3,
+        "priceHistory": {
+            "2020": 100,
+            "2021": 80,
+            "2022": 70,
+            "2023": 120,
+            "2024": 160,
+            "2025": 200,
+            "2026": 250
+        }
+    },
+    {
+        "id": "XIACY",
+        "name": "小米集团",
+        "category": "China_Project",
+        "appearDate": "2020-01-01",
+        "volatility": 0.4,
+        "priceHistory": {
+            "2020": 10,
+            "2021": 30,
+            "2022": 15,
+            "2023": 12,
+            "2024": 18,
+            "2025": 25,
+            "2026": 35
+        }
+    },
+    {
+        "id": "BYDDY",
+        "name": "比亚迪",
+        "category": "China_Project",
+        "appearDate": "2020-01-01",
+        "volatility": 0.5,
+        "priceHistory": {
+            "2020": 10,
+            "2021": 50,
+            "2022": 45,
+            "2023": 55,
+            "2024": 50,
+            "2025": 70,
+            "2026": 90
+        }
+    },
+    {
+        "id": "NIO",
+        "name": "蔚来汽车",
+        "category": "China_Project",
+        "appearDate": "2020-01-01",
+        "volatility": 0.7,
+        "priceHistory": {
+            "2020": 3.7,
+            "2021": 50,
+            "2022": 31,
+            "2023": 10,
+            "2024": 7,
+            "2025": 5,
+            "2026": 8
+        }
+    },
+    {
+        "id": "XPEV",
+        "name": "小鹏汽车",
+        "category": "China_Project",
+        "appearDate": "2020-08-27",
+        "volatility": 0.7,
+        "priceHistory": {
+            "2020": 20,
+            "2021": 50,
+            "2022": 25,
+            "2023": 15,
+            "2024": 8,
+            "2025": 12,
+            "2026": 20
+        }
+    },
+    {
+        "id": "DEEPSEEK",
+        "name": "深度求索 (DeepSeek)",
+        "category": "China_Project",
+        "appearDate": "2023-05-01",
+        "volatility": 0.8,
+        "priceHistory": {
+            "2023": 5,
+            "2024": 20,
+            "2025": 100,
+            "2026": 300
+        }
+    },
+    {
+        "id": "ZHIPU",
+        "name": "智谱AI",
+        "category": "China_Project",
+        "appearDate": "2023-01-01",
+        "volatility": 0.7,
+        "priceHistory": {
+            "2023": 8,
+            "2024": 25,
+            "2025": 60,
+            "2026": 120
+        }
+    },
+    {
+        "id": "MINIMAX",
+        "name": "MiniMax",
+        "category": "China_Project",
+        "appearDate": "2024-01-01",
+        "volatility": 0.8,
+        "priceHistory": {
+            "2024": 10,
+            "2025": 40,
+            "2026": 80
+        }
+    },
+    {
+        "id": "MOONSHOT",
+        "name": "月之暗面",
+        "category": "China_Project",
+        "appearDate": "2024-02-01",
+        "volatility": 0.8,
+        "priceHistory": {
+            "2024": 8,
+            "2025": 35,
+            "2026": 70
+        }
+    },
+    {
+        "id": "MANUS",
+        "name": "Manus",
+        "category": "Free_Market",
+        "appearDate": "2025-03-01",
+        "volatility": 0.8,
+        "priceHistory": {
+            "2025": 20,
+            "2026": 800
+        }
+    },
+    {
+        "id": "CURSOR",
+        "name": "Cursor",
+        "category": "Free_Market",
+        "appearDate": "2023-09-01",
+        "volatility": 0.6,
+        "priceHistory": {
+            "2023": 1,
+            "2024": 15,
+            "2025": 80,
+            "2026": 200
+        }
+    },
+    {
+        "id": "BTC",
+        "name": "比特币 (BTC)",
+        "category": "Free_Market",
+        "appearDate": "2020-01-01",
+        "volatility": 0.8,
+        "priceHistory": {
+            "2020": 7200,
+            "2021": 29000,
+            "2022": 46000,
+            "2023": 16600,
+            "2024": 62000,
+            "2025": 95000,
+            "2026": 150000
+        }
+    },
+    {
+        "id": "ETH",
+        "name": "以太坊 (ETH)",
+        "category": "Free_Market",
+        "appearDate": "2020-01-01",
+        "volatility": 0.85,
+        "priceHistory": {
+            "2020": 130,
+            "2021": 730,
+            "2022": 3700,
+            "2023": 1200,
+            "2024": 3000,
+            "2025": 4000,
+            "2026": 6000
+        }
+    },
+    {
+        "id": "GOLD",
+        "name": "现货黄金",
+        "category": "Free_Market",
+        "appearDate": "2020-01-01",
+        "volatility": 0.15,
+        "priceHistory": {
+            "2020": 1520,
+            "2021": 1900,
+            "2022": 1800,
+            "2023": 1850,
+            "2024": 2050,
+            "2025": 2300,
+            "2026": 2600
+        }
+    },
+    {
+        "id": "TAL",
+        "name": "好未来 (教育)",
+        "category": "Free_Market",
+        "appearDate": "2020-01-01",
+        "volatility": 0.9,
+        "priceHistory": {
+            "2020": 45,
+            "2021": 70,
+            "2022": 3,
+            "2023": 5,
+            "2024": 10,
+            "2025": 12,
+            "2026": 15
+        }
+    },
+    {
+        "id": "LKNCY",
+        "name": "瑞幸咖啡",
+        "category": "Free_Market",
+        "appearDate": "2020-01-01",
+        "volatility": 1.2,
+        "priceHistory": {
+            "2020": 40,
+            "2021": 2,
+            "2022": 8,
+            "2023": 20,
+            "2024": 30,
+            "2025": 45,
+            "2026": 60
+        }
+    },
+    {
+        "id": "GME",
+        "name": "游戏驿站 (GME)",
+        "category": "Free_Market",
+        "appearDate": "2020-01-01",
+        "volatility": 1.0,
+        "priceHistory": {
+            "2020": 1.5,
+            "2021": 80,
+            "2022": 35,
+            "2023": 20,
+            "2024": 15,
+            "2025": 10,
+            "2026": 5
+        }
+    },
+    {
+        "id": "LUNA",
+        "name": "Terra (LUNA)",
+        "category": "Free_Market",
+        "appearDate": "2020-07-01",
+        "volatility": 1.5,
+        "priceHistory": {
+            "2020": 0.5,
+            "2021": 0.8,
+            "2022": 85,
+            "2023": 0.0001,
+            "2024": 0.0001,
+            "2025": 0.0001,
+            "2026": 0.0001
+        }
+    },
+    {
+        "id": "EVERG",
+        "name": "恒大集团",
+        "category": "Free_Market",
+        "appearDate": "2020-01-01",
+        "volatility": 0.9,
+        "priceHistory": {
+            "2020": 18,
+            "2021": 14,
+            "2022": 1.5,
+            "2023": 0.3,
+            "2024": 0.1,
+            "2025": 0.01,
+            "2026": 0.00
+        }
+    },
+    {
+        "id": "SIVB",
+        "name": "硅谷银行",
+        "category": "Free_Market",
+        "appearDate": "2020-01-01",
+        "volatility": 0.9,
+        "priceHistory": {
+            "2020": 250,
+            "2021": 390,
+            "2022": 700,
+            "2023": 280,
+            "2024": 0.1,
+            "2025": 0.0,
+            "2026": 0.0
+        }
+    },
+    {
+        "id": "FTX",
+        "name": "FTX代币",
+        "category": "Free_Market",
+        "appearDate": "2020-01-01",
+        "volatility": 1.5,
+        "priceHistory": {
+            "2020": 3,
+            "2021": 50,
+            "2022": 40,
+            "2023": 1,
+            "2024": 0.5,
+            "2025": 0,
+            "2026": 0
+        }
+    }
+]

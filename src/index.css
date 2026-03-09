@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+:root {
+  --color-up: #ef4444; /* red-500 */
+  --color-down: #22c55e; /* green-500 */
+  
+  /* Bloomberg Style Variables */
+  --bg-dark: #0f172a;
+  --panel-bg: #1e293b;
+  --text-primary: #f8fafc;
+  --accent: #f59e0b; /* Amber */
+}
+
+body {
+  @apply bg-slate-950 text-slate-50 font-sans antialiased;
+  background-color: var(--bg-dark);
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg-dark);
+}
+::-webkit-scrollbar-thumb {
+  background: #334155;
+  border-radius: 4px;
+}
